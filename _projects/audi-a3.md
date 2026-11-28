@@ -85,6 +85,11 @@ Restore and maintain the car ahead of a planned supercharger build.
 
 Groundwork for a planned supercharger build. I modeled the supercharger's drive pulley in Fusion from the pulley ring drawing in the [Rotrex Technical Handbook](https://www.rotrexshop.com/wp-content/uploads/2024/03/Rotrex-Technical-Handbook-V1.6.pdf) (see also Rotrex's [technical data](https://www.rotrexshop.com/rotrex-technical-data/)).
 
+<figure class="figure figure-wide">
+  <a href="{{ '/assets/img/cad-cam/pulley-drawing.png' | relative_url }}"><img src="{{ '/assets/img/cad-cam/pulley-drawing.png' | relative_url }}" alt="Manufacturer's engineering drawing of the supercharger pulley ring, with a front view, section view, groove profile detail and counterbore detail" loading="lazy"></a>
+  <figcaption>The source drawing. Drawing © Rotrex A/S, from the <a href="https://www.rotrexshop.com/wp-content/uploads/2024/03/Rotrex-Technical-Handbook-V1.6.pdf">Rotrex Technical Handbook</a>. Click to enlarge.</figcaption>
+</figure>
+
 <div class="gallery gallery-cad gallery-2">
 {% include figure.html src="/assets/img/cad-cam/pulley-model.png" caption="Supercharger pulley wheel, modeled from the published drawing." alt="CAD model of a multi-groove supercharger pulley with a counterbored six-hole bolt pattern" %}
 {% include figure.html src="/assets/img/cad-cam/pulley-groove-sketch.png" caption="Belt groove profile sketch, revolved into the grooves." alt="Fusion sketch of the pulley's belt groove profile over the modeled grooves" %}
