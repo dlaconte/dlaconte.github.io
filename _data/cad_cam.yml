@@ -64,3 +64,15 @@
   software: Fusion
   caption: Sketch of the belt groove profile, built from the drawing's detail view and revolved into the grooves.
   project: audi-a3
+- image: /assets/img/cad-cam/dashpot-assembly.png
+  title: Rotational dashpot, assembly
+  software: Fusion
+  caption: Three-part assembly of the body, top and pawl component.
+- image: /assets/img/cad-cam/dashpot-joint.png
+  title: Rotational dashpot, joint motion
+  software: Fusion
+  caption: See-through view with a revolute joint, checking the pawl's 60° of rotation inside the body.
+- image: /assets/img/cad-cam/dashpot-pawl.png
+  title: Rotational dashpot, pawl
+  software: Fusion
+  caption: Pawl component with its shaft, arm and base tabs.
