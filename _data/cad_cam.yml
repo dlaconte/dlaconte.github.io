@@ -54,3 +54,11 @@
   software: Fusion CAM
   caption: Adaptive roughing, contours and trace for a small reverse-engineered bracket.
   project: shelf-bracket
+- image: /assets/img/cad-cam/pulley-model.png
+  title: Supercharger pulley wheel
+  software: Fusion
+  caption: Modeled from the manufacturer's published engineering drawing, including the counterbored bolt pattern.
+- image: /assets/img/cad-cam/pulley-groove-sketch.png
+  title: Pulley groove profile
+  software: Fusion
+  caption: Sketch of the belt groove profile, built from the drawing's detail view and revolved into the grooves.
