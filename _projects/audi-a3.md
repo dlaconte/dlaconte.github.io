@@ -80,3 +80,13 @@ Restore and maintain the car ahead of a planned supercharger build.
 {% include figure.html src="/assets/img/projects/audi-a3/parts-order.jpg" caption="Parts order: transmission and Haldex fluid, suspension components" alt="Bottles of transmission and Haldex fluid with suspension parts on the garage floor" %}
 {% include figure.html src="/assets/img/projects/audi-a3/trans-fluid-fill.jpg" caption="Filling the transmission fluid" alt="Transmission fluid being filled from a bottle through a hose under the car" %}
 </div>
+
+## Next: supercharger build
+
+Groundwork for a planned supercharger build. I modeled the supercharger's drive pulley in Fusion from the pulley ring drawing in the [Rotrex Technical Handbook](https://www.rotrexshop.com/wp-content/uploads/2024/03/Rotrex-Technical-Handbook-V1.6.pdf) (see also Rotrex's [technical data](https://www.rotrexshop.com/rotrex-technical-data/)).
+
+<div class="gallery gallery-cad gallery-2">
+{% include figure.html src="/assets/img/cad-cam/pulley-model.png" caption="Supercharger pulley wheel, modeled from the published drawing." alt="CAD model of a multi-groove supercharger pulley with a counterbored six-hole bolt pattern" %}
+{% include figure.html src="/assets/img/cad-cam/pulley-groove-sketch.png" caption="Belt groove profile sketch, revolved into the grooves." alt="Fusion sketch of the pulley's belt groove profile over the modeled grooves" %}
+</div>
+
