@@ -97,8 +97,16 @@ Time per part was cut in half, from 5.5 to 2.75 hours, with better surface finis
 {% include figure.html src="/assets/img/projects/cnc-coaster/batch-front.jpg" caption="Batch parts, logo face." alt="Several finished coasters showing the logo face" %}
 </div>
 
-## Next
+## Soft jaws
 
-I designed soft jaws to further improve production. They're being made next.
+To further improve production, I designed a set of soft jaws for the vise and milled them myself.
 
+<div class="gallery gallery-cad gallery-2">
 {% include figure.html src="/assets/img/projects/cnc-coaster/soft-jaws.png" caption="Soft jaw design." alt="CAD model of a soft jaw with a locating ledge and two mounting holes" %}
+</div>
+
+<div class="gallery gallery-tall gallery-3">
+{% include figure.html src="/assets/img/projects/cnc-coaster/soft-jaws-milling-1.jpg" caption="Milling the jaw profile." alt="Aluminum soft jaw blank in the vise being milled with coolant" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/soft-jaws-milling-2.jpg" caption="Finishing pass along the jaw." alt="End mill cutting along the length of the soft jaw with coolant spraying" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/soft-jaws-finished.jpg" caption="The finished pair on the vise." alt="Pair of finished machined aluminum soft jaws mounted on the mill vise" %}
+</div>
