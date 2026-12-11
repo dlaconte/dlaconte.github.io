@@ -3,9 +3,11 @@ title: Injection-molded wireless power connector
 order: 2
 category: Injection molding
 summary: Designed and injection molded a polypropylene bracket that gives my radar detector a magnetic power connection to its mount, iterating on 3D-printed mold inserts.
-hero: /assets/img/projects/radar-connector/final-brackets.jpg
-hero_alt: Two finished black molded brackets with magnetic pogo-pin connectors set into them
-card_image: /assets/img/projects/radar-connector/final-brackets.jpg
+hero: /assets/img/projects/radar-connector/final-pair.jpg
+hero_alt: The two finished molded brackets, wired with braided cable, with the magnetic pogo-pin connectors facing up
+card_image: /assets/img/projects/radar-connector/final-pair.jpg
+result: 75 parts
+result_note: 25 each of the mount bracket, radar bracket and cover. Measured variation stayed under 0.08 mm (1σ).
 facts:
   - label: Role
     value: Solo project for a class (design, molds, molding)
@@ -16,7 +18,7 @@ facts:
   - label: Mold inserts
     value: PETG (FDM) for early iterations, then SLA resin once the geometry was settled
   - label: Status
-    value: In progress. The brackets work; the cap fit is being refined
+    value: Complete
 ---
 
 ## Goal
@@ -58,6 +60,8 @@ An aluminum mold frame holds a pair of interchangeable insert halves, so each ne
 
 Early inserts were FDM printed in PETG, which made each change to the part cheap and fast to test. Early shots had flash and incomplete fills, and the bracket grew from a short version to the full L-bracket with a mounting tab.
 
+Every CAD change was checked against the process. Thin fins short-shot at 120 psi, so I thickened the radar-side bracket's fins from 0.65 to 1.5 mm. Holes went where a screw core could form them, and the cover kept even walls of about 1 mm so it filled evenly.
+
 <div class="gallery gallery-tall">
 {% include figure.html src="/assets/img/projects/radar-connector/fit-check-print.jpg" caption="Fit check with 3D-printed bracket prototypes before molding." alt="Yellow 3D-printed bracket prototypes fitted to the radar detector and mount" %}
 {% include figure.html src="/assets/img/projects/radar-connector/early-shot-flash.jpg" caption="An early shot on a PETG insert, with heavy flash." alt="Orange polypropylene shot over a purple printed insert, with large flash around the part" %}
@@ -80,17 +84,34 @@ Once the geometry was roughly settled, I printed the inserts in SLA resin. The r
 
 {% include figure.html src="/assets/img/projects/radar-connector/resin-vs-fdm-bracket.jpg" caption="Bracket inserts: resin (gray) vs. FDM (blue). The resin halves hold sharper edges and a smooth finish." alt="Gray resin bracket insert pair beside a blue FDM pair of the same design" %}
 
-## Where it stands
+## Final part
 
-The molded brackets are installed on the detector and mount, with the wiring connected and the magnetic pogo-pin connector set into the brackets.
+The finished system: a bracket on the detector and one on the mount, each holding half of the magnetic pogo-pin connector, with a molded cover on the cable end.
 
-{% include figure.html src="/assets/img/projects/radar-connector/installed.jpg" caption="Installed on the detector and mount, with the wiring connected." alt="Radar detector on its suction mount with the molded connector parts installed and a braided power cable connected" %}
-
-<div class="gallery">
-{% include figure.html src="/assets/img/projects/radar-connector/molded-vs-printed.jpg" caption="Molded brackets with connectors installed, next to a printed bracket." alt="Black molded brackets with magnetic pogo-pin connectors beside a 3D-printed bracket and a white cap" %}
-{% include figure.html src="/assets/img/projects/radar-connector/final-brackets.jpg" caption="Final parts: the full L-bracket and the short bracket." alt="Two finished black molded brackets with pogo-pin connectors" %}
+<div class="gallery gallery-tall">
+{% include figure.html src="/assets/img/projects/radar-connector/final-detector.jpg" caption="Detector-side bracket, with the pogo pins exposed." alt="Radar detector with the molded bracket and pogo-pin connector installed on its end" %}
+{% include figure.html src="/assets/img/projects/radar-connector/final-on-mount.jpg" caption="Detector seated on its mount." alt="Radar detector on its suction mount with the connector brackets joined and the cable routed away" %}
+{% include figure.html src="/assets/img/projects/radar-connector/final-mount-cable.jpg" caption="Mount-side bracket with the cable and cover." alt="Mount-side L-bracket wired with braided cable and the molded cover" %}
+{% include figure.html src="/assets/img/projects/radar-connector/final-installed.jpg" caption="Both halves installed." alt="Detector-side and mount-side brackets installed, shown separated" %}
 </div>
 
-## Next
+## Production run
 
-Get the cable-management cap to fit properly over the ends of the parts. The project is finished once it does.
+75 parts in total: 25 each of the mount bracket, radar bracket and cover, plus about 15 extra from a non-final mold.
+
+<div class="gallery">
+{% include figure.html src="/assets/img/projects/radar-connector/production-batch.jpg" caption="Part of the production run." alt="Many molded black brackets laid out on a workbench" %}
+{% include figure.html src="/assets/img/projects/radar-connector/production-run.jpg" caption="The full run laid out by part type." alt="The full production run of brackets and covers laid out in rows by part type" %}
+</div>
+
+## Consistency
+
+I measured all 25 parts of each type to check how consistent the molding was.
+
+| Part | n | Mean (mm) | Std. dev. (mm) | CV |
+| --- | --- | --- | --- | --- |
+| Mount bracket | 25 | 12.317 | 0.038 | 0.31% |
+| Radar bracket | 25 | 12.295 | 0.052 | 0.42% |
+| Cover | 25 | 14.689 | 0.077 | 0.52% |
+
+The brackets were the most consistent, because they shrink around a fixed core that forms the pogo-pin pocket. The cover varied the most, even scaled for its size, which matches how hard it was to get it to fit. The cover's difference from the mount bracket was statistically significant (p ≈ 0.001); the radar bracket's was not (p ≈ 0.13).

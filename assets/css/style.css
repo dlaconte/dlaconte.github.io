@@ -316,3 +316,9 @@ a.button-quiet:hover { background: transparent; color: var(--accent); border-col
 /* A single wide figure that shows the whole image, uncropped (e.g. labeled photos) */
 .project .prose > figure.figure-wide { max-width: 620px; margin: 20px 0 16px; }
 .figure-wide img { aspect-ratio: auto; object-fit: contain; }
+
+/* ---------- Tables in write-ups ---------- */
+.prose table { border-collapse: collapse; margin: 16px 0 20px; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.prose th, .prose td { padding: 8px 14px; border-bottom: 1px solid var(--line); text-align: right; }
+.prose th:first-child, .prose td:first-child { text-align: left; }
+.prose th { font-weight: 600; border-bottom: 2px solid var(--text); }
