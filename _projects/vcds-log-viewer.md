@@ -1,0 +1,94 @@
+---
+title: VCDS log viewer
+order: 6
+category: Software / Python
+summary: A Python tool that loads a VCDS OBD log from my car, reports its duration and sample rate, and graphs any field over the whole log or a chosen time window.
+hero: /assets/img/projects/vcds-log-viewer/plot-whole.png
+hero_alt: Line graph of short-term fuel trim, bank 1, over a 22-second VCDS log, produced by the tool
+card_image: /assets/img/projects/vcds-log-viewer/plot-card.png
+facts:
+  - label: Course
+    value: Final project, COMP 112 (Wesleyan), Fall 2026
+  - label: Language
+    value: Python, with pandas and matplotlib
+  - label: Input
+    value: VCDS OBD log files (CSV) from my 2006 Audi A3
+  - label: Status
+    value: Working; module-log support planned
+---
+
+## Goal
+
+VCDS logs are long CSV files: at higher sample rates, a few minutes of driving is thousands of rows across many columns. Reviewing them by scrolling through numbers was overwhelming. I wanted a tool that turns a log into a graph I can read at a glance, then lets me zoom into a time range if something looks off.
+
+## How it works
+
+1. **Checks the file.** It only accepts VCDS OBD logs: the second line of a real log starts with `OBD`, so anything else is rejected with a message.
+2. **Loads and cleans it.** It reads the CSV with pandas and strips the extra headings and columns VCDS adds.
+3. **Reports the basics.** It prints the log duration, the sample rate and a numbered list of fields.
+4. **Graphs a field.** You pick a field by number, then choose the whole log or a section between two times.
+
+Every prompt is checked: a field number that doesn't exist, a mode other than whole or section, or a time outside the log asks again instead of crashing. A wrong path, a non-VCDS file or a file that isn't text gets a clear message and another try.
+
+## Making the file readable
+
+A raw VCDS log can't be loaded into pandas as-is. It starts with a line of date and software info, then the `OBD` line, then two header rows. Every field also has its own time-stamp column, and the rows begin and end with empty columns:
+
+```csv
+Tuesday,25,August,2026,17:25:48:51400-VCID:...,VCDS Version: Release 26.3.0 (x64),...
+OBD --- ---  --,
+Marker,TIME,PID A - 006,TIME,PID B - 008,TIME,PID C - 007,TIME,PID D - 009
+,STAMP,Short Term Trim - Bank 1 ( %),STAMP,Short Term Trim - Bank 2 ( %),STAMP,...
+,0.41,3.9,0.10,3.9,0.21,0.0,0.31,0.0
+```
+
+The loader skips the first three lines and reads the file as Latin-1 text. A cleanup step then drops the repeated time stamps and the empty columns, and renames the first time column to `Time(s)`:
+
+```python
+def clean_file(df):
+    drop = []
+    for col in df.columns:
+        if col[0:5] == 'STAMP' and col != 'STAMP':
+            drop.append(col)
+        elif col[0:7] == 'Unnamed':
+            drop.append(col)
+    df = df.drop(columns=drop)
+    df = df.rename(columns={'STAMP': 'Time(s)'})
+    return df
+```
+
+That turns 10 messy columns into one time column plus the actual fields, ready to graph.
+
+## Using it
+
+A run on a fuel-trim log from my car:
+
+```text
+please input VCDS OBD log or stop to end: fuel_trims.CSV
+Log duration: 22 seconds
+Sample rate: 2.399  samples/sec
+field 1 : Short Term Trim - Bank 1 ( %)
+field 2 : Short Term Trim - Bank 2 ( %)
+field 3 : Long Term Trim - Bank 1 ( %)
+field 4 : Long Term Trim - Bank 2 ( %)
+ Enter the channel number to plot:1
+Plot whole log(w) or a section(s)?s
+log runs from 0.41 to 22.92 seconds
+start time(s):10
+end time(s):16
+```
+
+<div class="gallery gallery-wide gallery-plot">
+{% include figure.html src="/assets/img/projects/vcds-log-viewer/plot-whole.png" caption="The whole log: short-term fuel trim, bank 1." alt="Line graph of short-term fuel trim, bank 1, across the full 22-second log" %}
+{% include figure.html src="/assets/img/projects/vcds-log-viewer/plot-section.png" caption="The same field, zoomed into 10–16 s." alt="Line graph of short-term fuel trim, bank 1, between 10 and 16 seconds" %}
+</div>
+
+## Result
+
+The graphs gave me a quick check that the fuel trims showed no abnormalities, which would have taken far longer by reading the CSV.
+
+Because the tool only accepts OBD logs, it can't open module-specific logs, such as the transmission logs I used to diagnose a clutch chirp.
+
+## Next
+
+Add support for module-specific logs, which use a different file format from OBD logs.

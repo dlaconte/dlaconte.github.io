@@ -322,3 +322,18 @@ a.button-quiet:hover { background: transparent; color: var(--accent); border-col
 .prose th, .prose td { padding: 8px 14px; border-bottom: 1px solid var(--line); text-align: right; }
 .prose th:first-child, .prose td:first-child { text-align: left; }
 .prose th { font-weight: 600; border-bottom: 2px solid var(--text); }
+
+/* ---------- Code blocks in write-ups ---------- */
+.prose pre {
+  margin: 12px 0 18px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: var(--pending-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.prose pre code { font-size: inherit; background: none; padding: 0; }
+.prose :not(pre) > code { background: var(--pending-bg); padding: 1px 5px; border-radius: 4px; }
+.gallery-plot .figure img { aspect-ratio: auto; object-fit: contain; background: #ffffff; }
