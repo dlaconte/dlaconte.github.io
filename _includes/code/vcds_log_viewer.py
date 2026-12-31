@@ -3,25 +3,8 @@
 #Section 3
 
 
-'''
-suggestions
-
-make more exceptions
-put in preconditions
-work more on rest
-'''
-
-
-
-
-
 import pandas as pd
 import matplotlib.pyplot as plt
-
-
-
-
-
 
 
 def load_vcds_log(file):
@@ -41,8 +24,6 @@ def load_vcds_log(file):
     return df
 
 
-
-
 def log_info(df):
     """
     signature: DataFrame->NoneType
@@ -58,7 +39,6 @@ def log_info(df):
     for i in range (1, len(df.columns)):
 
         print ('field',i,':', df.columns[i])
-
 
 
 def clean_file(df): # removes useless headers to help with indexing
@@ -78,7 +58,6 @@ def clean_file(df): # removes useless headers to help with indexing
     df= df.drop(columns=drop)
     df = df.rename(columns={'STAMP':'Time(s)'})
     return df
-
 
 
 def get_time(channel,low,high):
@@ -102,9 +81,7 @@ def get_time(channel,low,high):
             print('Enter a number instead')
 
 
-
-
-def plot_channel(df): # seems fine
+def plot_channel(df):
     """
     signature: DataFrame->NoneType
     precondition: df is already cleaned
@@ -148,15 +125,6 @@ def plot_channel(df): # seems fine
     plt.show()
 
 
-#Add later, ability to over lay channel plots
-'''
-
-def plot_channels(df):
-    choice= input (' Do you want to plot one channel or multiple channels?')
-
-'''
-
-
 def file_import():
     """
     signature: NoneType->NoneType
@@ -181,7 +149,6 @@ def file_import():
             log_info(df)
             plot_channel(df)
 
-#keep adding errors if they pop up.
     except FileNotFoundError:
         print('no file path found')
         file_import()
@@ -191,13 +158,6 @@ def file_import():
     except OSError:
         print (' type more carefully, try again')
         file_import()
-
-
-#add more to files later
-
-
-
-
 
 
 file_import()

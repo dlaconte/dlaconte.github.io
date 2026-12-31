@@ -95,7 +95,7 @@ Add support for module-specific logs, which use a different file format from OBD
 
 ## Full code
 
-The complete program, as submitted: 203 lines of Python. [View it on GitHub](https://github.com/dlaconte/dlaconte.github.io/blob/main/_includes/code/vcds_log_viewer.py).
+The complete program: 163 lines of Python. [View it on GitHub](https://github.com/dlaconte/dlaconte.github.io/blob/main/_includes/code/vcds_log_viewer.py).
 
 <details markdown="1">
 <summary>Show the code</summary>
