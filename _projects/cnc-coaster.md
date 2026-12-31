@@ -86,11 +86,11 @@ I start by cutting the stock into 5 × 5 inch squares on the bandsaw. Next I mil
 
 ### Flycut clearance
 
-The flycutter ran very close to the rotary axis. I set up the toolpath so the flycutter cleared it while still leaving the flycut finish I wanted.
+I face the stock with a 3 inch diameter flycutter, which passes less than half an inch from the mill's rotary axis. I had to set up the toolpath so it would never hit the rotary axis while still leaving the flycut finish I wanted.
 
 <div class="gallery gallery-tall gallery-2">
-{% include figure.html src="/assets/img/projects/cnc-coaster/flycut-clearance-1.jpg" caption="Flycutter passing close to the rotary axis." alt="Flycutter on the mill spindle positioned just past the rotary axis" %}
-{% include figure.html src="/assets/img/projects/cnc-coaster/flycut-clearance-2.jpg" caption="Clearance between the flycutter and the rotary axis." alt="Second view of the flycutter clearing the rotary axis" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/flycut-clearance-1.jpg" caption="The 3 inch flycutter at the edge of the part, with the rotary axis on the left." alt="Flycutter on the mill spindle positioned just past the rotary axis" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/flycut-clearance-2.jpg" caption="Less than half an inch between the flycutter and the rotary axis." alt="Second view of the flycutter clearing the rotary axis" %}
 </div>
 
 ## Result
