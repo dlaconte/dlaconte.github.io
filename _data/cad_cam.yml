@@ -57,7 +57,7 @@
 - image: /assets/img/cad-cam/pulley-model.png
   title: Supercharger pulley wheel
   software: Fusion
-  caption: Modeled from the pulley ring drawing in the Rotrex Technical Handbook, for a planned supercharger build.
+  caption: Modeled from the pulley ring drawing in the Rotrex Technical Handbook, for a future supercharger build.
   project: audi-a3
 - image: /assets/img/cad-cam/pulley-groove-sketch.png
   title: Pulley groove profile

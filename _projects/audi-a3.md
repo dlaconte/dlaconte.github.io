@@ -107,9 +107,9 @@ K2 is slipping even with the right pressure on it, which points to the clutch pl
 {% include figure.html src="/assets/img/projects/audi-a3/trans-fluid-fill.jpg" caption="Filling the transmission fluid" alt="Transmission fluid being filled from a bottle through a hose under the car" %}
 </div>
 
-## Next: supercharger build
+## Future: supercharger build
 
-Groundwork for a planned supercharger build. I modeled the supercharger's drive pulley in Fusion from the pulley ring drawing in the [Rotrex Technical Handbook](https://www.rotrexshop.com/wp-content/uploads/2024/03/Rotrex-Technical-Handbook-V1.6.pdf) (see also Rotrex's [technical data](https://www.rotrexshop.com/rotrex-technical-data/)).
+I modeled the supercharger's drive pulley in Fusion from the pulley ring drawing in the [Rotrex Technical Handbook](https://www.rotrexshop.com/wp-content/uploads/2024/03/Rotrex-Technical-Handbook-V1.6.pdf) (see also Rotrex's [technical data](https://www.rotrexshop.com/rotrex-technical-data/)).
 
 <figure class="figure figure-wide">
   <a href="{{ '/assets/img/cad-cam/pulley-drawing.png' | relative_url }}"><img src="{{ '/assets/img/cad-cam/pulley-drawing.png' | relative_url }}" alt="Manufacturer's engineering drawing of the supercharger pulley ring, with a front view, section view, groove profile detail and counterbore detail" loading="lazy"></a>
