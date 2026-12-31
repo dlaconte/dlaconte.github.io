@@ -34,13 +34,10 @@ Every prompt is checked: a field number that doesn't exist, a mode other than wh
 
 A raw VCDS log can't be loaded into pandas as-is. It starts with a line of date and software info, then the `OBD` line, then two header rows. Every field also has its own time-stamp column, and the rows begin and end with empty columns:
 
-```csv
-Tuesday,25,August,2026,17:25:48:51400-VCID:...,VCDS Version: Release 26.3.0 (x64),...
-OBD --- ---  --,
-Marker,TIME,PID A - 006,TIME,PID B - 008,TIME,PID C - 007,TIME,PID D - 009
-,STAMP,Short Term Trim - Bank 1 ( %),STAMP,Short Term Trim - Bank 2 ( %),STAMP,...
-,0.41,3.9,0.10,3.9,0.21,0.0,0.31,0.0
-```
+<figure class="figure figure-wide figure-full">
+  <a href="{{ '/assets/img/projects/vcds-log-viewer/raw-csv.png' | relative_url }}"><img src="{{ '/assets/img/projects/vcds-log-viewer/raw-csv.png' | relative_url }}" alt="Spreadsheet view of a raw VCDS log: a date and software line, an OBD line, two header rows, then columns of time stamps and fuel-trim values" loading="lazy"></a>
+  <figcaption>Raw output of a VCDS data log (fuel_trims.CSV), opened as a spreadsheet: the first 14 of its 59 lines. The VCDS interface ID is hidden.</figcaption>
+</figure>
 
 The loader skips the first three lines and reads the file as Latin-1 text. A cleanup step then drops the repeated time stamps and the empty columns, and renames the first time column to `Time(s)`:
 
