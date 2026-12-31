@@ -6,6 +6,9 @@ url: "https://dominiclaconte.com"
 email: dlaconte@wesleyan.edu
 linkedin: https://www.linkedin.com/in/dominic-laconte
 
+# About section: write the text in _includes/about.md, then change this to true.
+show_about: false
+
 markdown: kramdown
 
 collections:

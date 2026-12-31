@@ -54,6 +54,7 @@ title: Dominic LaConte
   </div>
 </section>
 
+{% if site.show_about %}
 <section id="about" class="wrap section about">
   <h2>About</h2>
   <div class="prose">
@@ -61,3 +62,4 @@ title: Dominic LaConte
     {{ about | markdownify }}
   </div>
 </section>
+{% endif %}

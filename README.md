@@ -7,7 +7,7 @@ Personal portfolio site, served at [dominiclaconte.com](https://dominiclaconte.c
 | To change | Edit |
 | --- | --- |
 | Email, LinkedIn | `_config.yml` |
-| About me text | `_includes/about.md` |
+| About me text | `_includes/about.md`, then set `show_about: true` in `_config.yml` |
 | Intro line under your name | `index.html` (top) |
 | CAD/CAM gallery | `_data/cad_cam.yml` + images in `assets/img/cad-cam/` |
 | A project's write-up | `_projects/<name>.md` |
