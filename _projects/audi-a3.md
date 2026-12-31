@@ -9,7 +9,7 @@ facts:
   - label: Car
     value: 2006 Audi A3 3.2 quattro (VR6)
   - label: Shown
-    value: Propshaft; valve cover gasket and PCV; CV axle; fluids and suspension
+    value: DSG clutch diagnosis, propshaft, valve cover gasket and PCV, CV axle, fluids and suspension
   - label: Also done
     value: Engine, transmission and dogbone mounts
   - label: Learned from
@@ -23,6 +23,26 @@ facts:
 ## Goal
 
 Understand how each system on the car works well enough to diagnose problems and fix them myself, and get the car ready for a supercharger build.
+
+## DSG clutch diagnosis (in progress)
+
+**Symptom:** A short chirp and shudder, mostly in 2nd gear, when torque builds quickly around 1,900–2,300 rpm.
+
+**Diagnosis:** I logged the transmission with VCDS while holding 2nd gear up a hill, and added a marker to the log each time I felt a chirp. Every slip I caught was on K2, the clutch that drives the even gears. It slips for about 0.1 seconds, then grabs again.
+
+I used the logs to rule out two other causes:
+
+- **The driveline.** The slip is between the engine and the K2 shaft, so it is happening inside the transmission.
+- **Clutch pressure.** I recorded K2's pressure on the last run, and it followed what the transmission computer asked for through every slip.
+
+K2 is slipping even with the right pressure on it, which points to the clutch plates or how they grip with the fluid.
+
+<figure class="figure figure-wide">
+  <a href="{{ '/assets/img/projects/audi-a3/dsg-slip-chart.png' | relative_url }}"><img src="{{ '/assets/img/projects/audi-a3/dsg-slip-chart.png' | relative_url }}" alt="Two graphs over 1.5 seconds: K2 shaft speed drops to 2080 rpm then jumps to 2304 rpm, while K2 pressure climbs smoothly to 6.41 bar" loading="lazy"></a>
+  <figcaption>One slip from my VCDS log. The K2 shaft drops 128 rpm and then jumps 224 rpm (top) while its pressure keeps climbing (bottom). The dashed line is where I marked the chirp.</figcaption>
+</figure>
+
+**Next:** Replace the clutch packs, then repeat the same logs to confirm the slip is gone.
 
 ## Job 1: Propshaft replacement
 
