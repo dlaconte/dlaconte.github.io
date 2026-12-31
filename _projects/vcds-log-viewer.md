@@ -7,14 +7,16 @@ hero: /assets/img/projects/vcds-log-viewer/plot-whole.png
 hero_alt: Line graph of short-term fuel trim, bank 1, over a 22-second VCDS log, produced by the tool
 card_image: /assets/img/projects/vcds-log-viewer/plot-card.png
 facts:
-  - label: Course
-    value: Final project, COMP 112 (Wesleyan), Fall 2026
-  - label: Language
-    value: Python, with pandas and matplotlib
+  - label: Role
+    value: Final project for COMP 112, Wesleyan
+  - label: When
+    value: Fall 2026
+  - label: Status
+    value: Working, with support for more log types planned
+  - label: Tools
+    value: Python, pandas, matplotlib
   - label: Input
     value: Data logs (CSV files) recorded from my 2006 Audi A3
-  - label: Status
-    value: Working; module-log support planned
 ---
 
 ## Goal

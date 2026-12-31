@@ -6,18 +6,22 @@ summary: Self-taught diagnosis, repair and maintenance on my 2006 Audi A3 3.2 qu
 hero: /assets/img/projects/audi-a3/hero.jpg
 hero_alt: The Audi A3 on jack stands in a home garage, hood up and front bumper removed
 facts:
+  - label: Role
+    value: Personal project, self-taught
+  - label: When
+    value: 2025 – present
+  - label: Status
+    value: Ongoing
+  - label: Tools
+    value: VCDS (Audi and VW diagnostic software), factory torque specs
+  - label: Learned from
+    value: Audi service manuals, forums and YouTube
   - label: Car
     value: 2006 Audi A3 3.2 quattro (VR6)
   - label: Shown
     value: DSG clutch diagnosis, propshaft, valve cover gasket and PCV, CV axle, fluids and suspension
   - label: Also done
     value: Engine, transmission and dogbone mounts
-  - label: Learned from
-    value: Audi service manuals, forums and YouTube
-  - label: Tools
-    value: VCDS (Audi and VW diagnostic software), factory torque specs
-  - label: When
-    value: 2025 – present
 ---
 
 ## Goal

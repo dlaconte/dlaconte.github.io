@@ -11,12 +11,12 @@ result_note: Total time per part, including setup, prep and machining. Cycle tim
 facts:
   - label: Role
     value: CNC/CAM Technician, Wesleyan College of Design and Engineering Studies
-  - label: Tools
-    value: Fusion CAM, Tormach PCNC 1100
   - label: When
     value: April 2026 – present
   - label: Status
     value: In departmental use
+  - label: Tools
+    value: Fusion CAM, Tormach PCNC 1100
 ---
 
 ## Goal

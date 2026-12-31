@@ -11,14 +11,16 @@ result_note: Standard deviation of the pogo pin slot across 25 molded mount brac
 facts:
   - label: Role
     value: Solo project for a class (design, molds, molding)
-  - label: Process
-    value: 120 psi benchtop injection molder
+  - label: When
+    value: Fall 2026
+  - label: Status
+    value: Complete
+  - label: Tools
+    value: Fusion, 120 psi benchtop injection molder, FDM and SLA 3D printing
   - label: Material
     value: Polypropylene
   - label: Mold inserts
     value: PETG (FDM) for early iterations, then SLA resin on a Form 4. Final inserts in Formlabs Grey V5
-  - label: Status
-    value: Complete
 ---
 
 ## Goal

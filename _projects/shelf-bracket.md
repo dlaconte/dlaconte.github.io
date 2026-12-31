@@ -10,6 +10,8 @@ facts:
     value: Rapid Prototyping Lab Technician, Virginia Tech
   - label: When
     value: Summer 2026
+  - label: Status
+    value: Complete
   - label: Tools
     value: Fusion (CAD/CAM), Tormach PCNC 440, FDM 3D printing
   - label: Output
