@@ -1,5 +1,5 @@
 ---
-title: VCDS log viewer
+title: Car data log viewer
 order: 3
 category: Software / Python
 summary: A Python tool that graphs the sensor data recorded by VCDS, the diagnostic software I use on my car, so I can spot problems without scrolling through a spreadsheet.
