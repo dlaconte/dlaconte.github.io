@@ -2,7 +2,7 @@
 title: Audi A3 engine and driveline work
 order: 4
 category: Automotive
-summary: Diagnosis, repair and maintenance on my 2006 Audi A3 3.2 quattro, ahead of a planned supercharger build.
+summary: Self-taught diagnosis, repair and maintenance on my 2006 Audi A3 3.2 quattro.
 hero: /assets/img/projects/audi-a3/hero.jpg
 hero_alt: The Audi A3 on jack stands in a home garage, hood up and front bumper removed
 facts:
@@ -12,21 +12,25 @@ facts:
     value: Propshaft; valve cover gasket and PCV; CV axle; fluids and suspension
   - label: Also done
     value: Engine, transmission and dogbone mounts
+  - label: Learned from
+    value: Audi service manuals, forums and YouTube
   - label: Tools
-    value: VCDS diagnostics, factory service manual and torque specs
+    value: VCDS diagnostics and factory torque specs
   - label: When
     value: 2025 – present
 ---
 
 ## Goal
 
-Restore and maintain the car ahead of a planned supercharger build.
+Understand how each system on the car works well enough to diagnose problems and fix them myself, and get the car ready for a supercharger build.
 
 ## Job 1: Propshaft replacement
 
-**Why:** The car had a shudder and vibration under acceleration, the center carrier bearing was worn, and the flex disc showed dry rot and cracking. I ruled out the mounts and axle before settling on the propshaft.
+**Symptom:** Shudder and vibration under acceleration.
 
-**Work:** Removed the full exhaust, the O2 sensors and the dogbone mount, then installed a new propshaft. All torque-to-yield bolts were replaced and torqued to spec.
+**Diagnosis:** I ruled out the mounts and the axle first. The propshaft had a worn center carrier bearing, and its flex disc showed dry rot and cracking.
+
+**Repair:** I removed the full exhaust, the O2 sensors and the dogbone mount, then installed a new propshaft. I replaced all of the torque-to-yield bolts and torqued them to spec.
 
 <div class="gallery gallery-3">
 {% include figure.html src="/assets/img/projects/audi-a3/flex-disc-cracked.jpg" caption="Flex disc with dry rot and cracking" alt="Propshaft flex disc showing dry rot and cracks" %}
@@ -50,9 +54,11 @@ Restore and maintain the car ahead of a planned supercharger build.
 
 ## Job 2: Valve cover gasket and PCV
 
-**Why:** Oil leak from the valve cover and a whistling PCV system.
+**Symptom:** An oil leak and a whistle from the engine.
 
-**Work:** Put the car in service position, removed the intake manifold, and replaced the valve cover gasket, PCV system and intake manifold gasket. The engine and transmission mounts were done at the same time.
+**Diagnosis:** The oil was coming from a cracked valve cover gasket, and the whistle was the PCV system.
+
+**Repair:** I put the car in service position, removed the intake manifold, and replaced the valve cover gasket, PCV system and intake manifold gasket. I did the engine and transmission mounts at the same time.
 
 **Problem:** The intake manifold on this engine takes a long time to remove. The service manual calls for shifting the radiators and crash bar forward 3 inches for clearance.
 
@@ -66,15 +72,15 @@ Restore and maintain the car ahead of a planned supercharger build.
 
 ## Job 3: Front CV axle
 
-**Why:** The front driver-side CV boot was leaking.
+**Diagnosis:** The front driver-side CV boot was leaking.
 
-**Work:** Replaced the front driver-side axle.
+**Repair:** I replaced the front driver-side axle.
 
 {% include figure.html src="/assets/img/projects/audi-a3/cv-boot-leak.jpg" caption="Leaking CV boot on the front driver-side axle" alt="CV boot with grease leaking out, under the car" %}
 
 ## Job 4: Fluids and suspension
 
-**Work:** Ordered and replaced the transmission fluid, Haldex fluid and several suspension components.
+**Maintenance:** I changed the transmission fluid and Haldex fluid, and replaced several suspension components.
 
 <div class="gallery gallery-2">
 {% include figure.html src="/assets/img/projects/audi-a3/parts-order.jpg" caption="Parts order: transmission and Haldex fluid, suspension components" alt="Bottles of transmission and Haldex fluid with suspension parts on the garage floor" %}
