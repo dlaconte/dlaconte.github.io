@@ -27,7 +27,7 @@ Give my radar detector a magnetic power connection to its mount. Molded brackets
 
 ## Fitting an existing system
 
-The hardest part was that I had to work within the bounds of a pre-existing system. I couldn't change the detector, the mount or the pogo-pin connector, so my parts had to fit all three. Since I was relying on multiple press fits in my design, I had to make sure those worked along with the features that interact with the detector and the mount.
+The hardest part was that I had to work within the bounds of a pre-existing system. Since I was relying on multiple press fits in my design, I had to make sure those worked along with the features that interact with the detector and the mount.
 
 I worked in this order:
 
