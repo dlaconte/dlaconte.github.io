@@ -106,7 +106,11 @@ Time per part was cut in half, from 5.5 to 2.75 hours, with better surface finis
 
 ## Soft jaws
 
-Milling the end notches works, but it adds a prep step to every part. I designed and milled a set of soft jaws to hold and locate the part in the vise instead, so I can move away from the notches.
+I designed and milled a set of soft jaws to cut out the setup work I repeat on every part:
+
+- **No more probing each part.** I currently probe 4 times per part. With the soft jaws, I should only have to set the coordinates once at the start.
+- **Fewer tool changes.** I can flip the part in the jaws and keep using the same tool. For example, I can engrave one side, flip the part, and engrave the other side without a tool change.
+- **No end notches.** The jaws locate the part, so I can drop that prep step.
 
 <div class="gallery gallery-cad gallery-2">
 {% include figure.html src="/assets/img/projects/cnc-coaster/soft-jaws.png" caption="Soft jaw design." alt="CAD model of a soft jaw with a locating ledge and two mounting holes" %}
