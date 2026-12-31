@@ -52,7 +52,14 @@ I went through the program looking for operations that could run faster and tool
 
 ### Floor finish
 
-The baseline's poor floor finish was fixed with a roughing pass followed by custom finishing passes on the pocket floors.
+The original program left uneven, overlapping cutter marks on the pocket floors. I replaced it with a roughing pass followed by custom finishing passes, which leave an even, consistent pattern.
+
+<div class="gallery gallery-wide">
+{% include figure.html src="/assets/img/projects/cnc-coaster/floor-before.jpg" caption="Before: center pocket floor from the original program." alt="Close-up of the original coaster's center pocket, with uneven, overlapping cutter marks on the floor" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/floor-after.jpg" caption="After: the same pocket from my program." alt="Close-up of the same pocket on the new coaster, with an even, concentric finishing pattern on the floor" %}
+</div>
+
+The toolpaths behind the new finish:
 
 <div class="gallery gallery-cad gallery-3">
 {% include figure.html src="/assets/img/projects/cnc-coaster/cam-roughing.png" caption="Roughing pass on the pocket floor." alt="2D pocket roughing toolpath on the coaster's logo face" %}

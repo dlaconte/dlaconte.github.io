@@ -342,3 +342,6 @@ a.button-quiet:hover { background: transparent; color: var(--accent); border-col
 .prose summary { cursor: pointer; padding: 12px 0; font-weight: 600; color: var(--accent); }
 .prose details pre { max-height: 640px; }
 .project .prose > figure.figure-full { max-width: none; }
+
+/* Space between a photo row and the text after it */
+.project .prose > .gallery + p { margin-top: 22px; }
