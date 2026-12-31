@@ -345,3 +345,9 @@ a.button-quiet:hover { background: transparent; color: var(--accent); border-col
 
 /* Space between a photo row and the text after it */
 .project .prose > .gallery + p { margin-top: 22px; }
+
+/* Wide tables scroll inside their own box on phones */
+@media (max-width: 600px) {
+  .prose table { display: block; max-width: 100%; overflow-x: auto; font-size: 0.85rem; }
+  .prose th, .prose td { padding: 8px 9px; }
+}

@@ -6,8 +6,8 @@ summary: Designed and injection molded a polypropylene bracket that gives my rad
 hero: /assets/img/projects/radar-connector/final-pair.jpg
 hero_alt: The two finished molded brackets, wired with braided cable, with the magnetic pogo-pin connectors facing up
 card_image: /assets/img/projects/radar-connector/final-pair.jpg
-result: 75 parts
-result_note: 25 each of the mount bracket, radar bracket and cover. Measured variation stayed under 0.08 mm (1σ).
+result: 0.038 mm
+result_note: Standard deviation of the connector slot across 25 molded mount brackets, about 0.0015 in. 75 parts molded in total.
 facts:
   - label: Role
     value: Solo project for a class (design, molds, molding)
@@ -16,7 +16,7 @@ facts:
   - label: Material
     value: Polypropylene
   - label: Mold inserts
-    value: PETG (FDM) for early iterations, then SLA resin once the geometry was settled
+    value: PETG (FDM) for early iterations, then SLA resin on a Form 4. Final inserts in Formlabs Grey V5
   - label: Status
     value: Complete
 ---
@@ -25,9 +25,26 @@ facts:
 
 Give my radar detector a magnetic power connection to its mount. Molded brackets hold a magnetic pogo-pin connector between the detector and the mount, so power connects when the detector is set in place. A molded cap fits over the ends of the parts for cable management.
 
+## Fitting an existing system
+
+The hardest part was that I wasn't starting from scratch. The detector, the mount and the pogo-pin connector already existed, and my parts had to work with all three. Every measurement had to be right, the mounting points had to line up, and the two halves still had to connect when the detector sat on the mount.
+
+I worked in this order:
+
+1. Measured the detector and mount and modeled them as rough bodies.
+2. Drew the bracket profiles around them, so the mounting points were part of the design from the start.
+3. Modeled the pogo-pin connector. It is press-fit into the brackets, which made it the most critical tolerance.
+4. 3D printed the brackets and checked them on the real detector and mount before molding.
+
+<div class="gallery gallery-3">
+{% include figure.html src="/assets/img/projects/radar-connector/cad-detector-mount.jpg" caption="Rough model of the detector and mount, with the brackets built around them." alt="CAD model of the radar detector body with bracket shapes at its mounting end" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-bracket-profile.jpg" caption="Bracket profile drawn to fit the existing geometry." alt="CAD sketch of the bracket profile over the bracket body" %}
+{% include figure.html src="/assets/img/projects/radar-connector/fit-check-print.jpg" caption="Fit check with 3D-printed bracket prototypes before molding." alt="Yellow 3D-printed bracket prototypes fitted to the radar detector and mount" %}
+</div>
+
 ## Design
 
-I modeled the brackets, the cap and the connector in Fusion. The connector pocket is sized to the magnetic pogo-pin connector: a 14.50 × 4.00 mm slot with Ø3.00 mm magnet holes and Ø1.50 mm pin holes.
+I modeled the brackets, the cap and the connector in Fusion. The connector is 14.50 × 4.00 mm overall with a 12.50 mm body, and everything else is sized around it.
 
 <div class="gallery gallery-cad gallery-3">
 {% include figure.html src="/assets/img/projects/radar-connector/cad-l-bracket.png" caption="Final L-bracket, with the mounting tab, screw hole and connector slot." alt="CAD model of the L-shaped bracket with a square mounting tab and an oval connector slot" %}
@@ -35,7 +52,7 @@ I modeled the brackets, the cap and the connector in Fusion. The connector pocke
 {% include figure.html src="/assets/img/projects/radar-connector/cad-bracket.png" caption="Short bracket version, with the connector slot." alt="CAD model of the bracket with an oval connector slot and a mounting hole in one tab" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-clip.png" caption="Cable-management cap that fits over the ends of the parts." alt="CAD model of the small cable-management cap with a raised oval collar" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-connector.png" caption="Model of the magnetic pogo-pin connector, used to size its pocket." alt="CAD model of the pogo-pin connector with two magnet faces and two pin holes" %}
-{% include figure.html src="/assets/img/projects/radar-connector/cad-connector-sketch.png" caption="Connector pocket sketch: 14.50 × 4.00 mm slot, Ø3.00 magnet and Ø1.50 pin holes." alt="Dimensioned sketch of the connector pocket" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-connector-sketch.png" caption="Connector dimensions: 12.50 mm body, 14.50 mm overall, Ø3.00 magnets and Ø1.50 pins." alt="Dimensioned sketch of the pogo-pin connector" %}
 </div>
 
 ## Mold setup
@@ -63,7 +80,6 @@ Early inserts were FDM printed in PETG, which made each change to the part cheap
 Every CAD change was checked against the process. Thin fins short-shot at 120 psi, so I thickened the radar-side bracket's fins from 0.65 to 1.5 mm. Holes went where a screw core could form them, and the cover kept even walls of about 1 mm so it filled evenly.
 
 <div class="gallery gallery-tall">
-{% include figure.html src="/assets/img/projects/radar-connector/fit-check-print.jpg" caption="Fit check with 3D-printed bracket prototypes before molding." alt="Yellow 3D-printed bracket prototypes fitted to the radar detector and mount" %}
 {% include figure.html src="/assets/img/projects/radar-connector/early-shot-flash.jpg" caption="An early shot on a PETG insert, with heavy flash." alt="Orange polypropylene shot over a purple printed insert, with large flash around the part" %}
 {% include figure.html src="/assets/img/projects/radar-connector/fdm-insert-shot.jpg" caption="A cleaner shot on an FDM insert, sprue and runner still attached." alt="Orange FDM insert in the mold frame with a black sprue and runner" %}
 {% include figure.html src="/assets/img/projects/radar-connector/shot-on-insert.jpg" caption="L-bracket shot on a PETG insert." alt="Black molded L-bracket with sprue still attached, sitting on a blue printed insert" %}
@@ -74,7 +90,7 @@ Every CAD change was checked against the process. Thin fins short-shot at 120 ps
 
 ## Moving to resin inserts
 
-Once the geometry was roughly settled, I printed the inserts in SLA resin. The resin inserts have smoother surfaces and finer detail than the FDM versions, which shows directly on the molded part.
+Once the geometry was roughly settled, I switched to SLA resin inserts printed on a Form 4, and made the final set in Formlabs Grey V5. The resin inserts have smoother surfaces and finer detail than the FDM versions, which shows directly on the molded part.
 
 <div class="gallery gallery-tall">
 {% include figure.html src="/assets/img/projects/radar-connector/resin-cure.jpg" caption="Resin inserts in the cure station." alt="Two resin mold inserts curing in a Formlabs cure station" %}
@@ -104,14 +120,16 @@ The finished system: a bracket on the detector and one on the mount, each holdin
 {% include figure.html src="/assets/img/projects/radar-connector/production-run.jpg" caption="The full run laid out by part type." alt="The full production run of brackets and covers laid out in rows by part type" %}
 </div>
 
-## Consistency
+## Tolerances
 
-I measured all 25 parts of each type to check how consistent the molding was.
+The press fit only works if the slot for the pogo-pin connector comes out the same size every time, so I measured that feature on 25 parts of each type.
 
-| Part | n | Mean (mm) | Std. dev. (mm) | CV |
+| Part | Connector size (mm) | Measured mean (mm) | Std. dev. (mm) | Std. dev. (in) |
 | --- | --- | --- | --- | --- |
-| Mount bracket | 25 | 12.317 | 0.038 | 0.31% |
-| Radar bracket | 25 | 12.295 | 0.052 | 0.42% |
-| Cover | 25 | 14.689 | 0.077 | 0.52% |
+| Mount bracket | 12.50 | 12.317 | 0.038 | 0.0015 |
+| Radar bracket | 12.50 | 12.295 | 0.052 | 0.0020 |
+| Cover | 14.50 | 14.689 | 0.077 | 0.0030 |
 
-The brackets were the most consistent, because they shrink around a fixed core that forms the pogo-pin pocket. The cover varied the most, even scaled for its size, which matches how hard it was to get it to fit. The cover's difference from the mount bracket was statistically significant (p ≈ 0.001); the radar bracket's was not (p ≈ 0.13).
+Both bracket slots came out about 0.2 mm smaller than the connector body, which gives the press fit, and their averages are only 0.02 mm apart. The cover came out about 0.2 mm larger than the connector, so it can fit over it.
+
+The brackets were the most consistent because they shrink around a fixed core that forms the slot. The cover varied about twice as much as the mount bracket (p ≈ 0.001), which matches how hard it was to get it to fit. My takeaway was that constrained features hold tolerance.
