@@ -25,7 +25,7 @@ facts:
 
 ## Goal
 
-Give my radar detector a magnetic power connection to its mount. Molded brackets hold a magnetic pogo pin between the detector and the mount, so power connects when the detector is set in place. A molded cap press-fits onto the ends of the parts for cable management.
+Give my radar detector a magnetic power connection to its mount. Molded brackets hold a magnetic pogo pin between the detector and the mount, so power connects when the detector is set in place. A molded cap presses into the brackets for cable management.
 
 ## Fitting an existing system
 
@@ -52,7 +52,7 @@ I modeled the brackets, the cap and the pogo pin in Fusion. The pogo pin is 14.5
 {% include figure.html src="/assets/img/projects/radar-connector/cad-l-bracket.png" caption="Final L-bracket, with the mounting tab, screw hole and pogo pin slot." alt="CAD model of the L-shaped bracket with a square mounting tab and an oval pogo pin slot" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-l-bracket-side.png" caption="L-bracket, side view." alt="Side view of the L-bracket CAD model" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-bracket.png" caption="Short bracket version, with the pogo pin slot." alt="CAD model of the bracket with an oval pogo pin slot and a mounting hole in one tab" %}
-{% include figure.html src="/assets/img/projects/radar-connector/cad-clip.png" caption="Cable-management cap that fits over the ends of the parts." alt="CAD model of the small cable-management cap with a raised oval collar" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-clip.png" caption="Cable-management cap that presses into the bracket." alt="CAD model of the small cable-management cap with a raised oval collar" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-connector.png" caption="Model of the magnetic pogo pin, used to size its slot." alt="CAD model of the pogo pin, with two magnet faces and two contact pins" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-connector-sketch.png" caption="Pogo pin dimensions: 12.50 mm body, 14.50 mm overall, Ø3.00 magnets and Ø1.50 pins." alt="Dimensioned sketch of the pogo pin" %}
 </div>
@@ -132,6 +132,6 @@ The pogo pin and the cap are both press fits, so they only work if the parts com
 | Radar bracket | 12.50 | 12.295 | 0.052 | 0.0020 |
 | Cap | 14.50 | 14.689 | 0.077 | 0.0030 |
 
-Both bracket slots came out about 0.2 mm smaller than the pogo pin body, which gives the press fit, and their averages are only 0.02 mm apart. The cap is also press-fit, and averaged about 0.2 mm over the 14.50 mm dimension.
+Both bracket slots came out about 0.2 mm smaller than the pogo pin body, which gives the press fit, and their averages are only 0.02 mm apart. The cap averaged about 0.2 mm larger than the 14.50 mm opening it presses into, which is what holds it in the bracket.
 
 The brackets were the most consistent because they shrink around a fixed core that forms the slot. The cap varied about twice as much as the mount bracket (p ≈ 0.001), which matches how hard it was to get it to fit. My takeaway was that constrained features hold tolerance.
