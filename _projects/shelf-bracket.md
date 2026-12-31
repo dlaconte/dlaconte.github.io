@@ -1,6 +1,6 @@
 ---
 title: Small-part machining tutorial
-order: 3
+order: 5
 category: CNC / Training
 summary: Reverse engineered a steel shelf bracket, machined it in aluminum, and made an instructional video on milling small parts for the lab's students.
 hero: /assets/img/projects/shelf-bracket/cover.jpg

@@ -1,6 +1,6 @@
 ---
 title: FPV drone build
-order: 6
+order: 7
 published: false   # hidden for now; delete this line to bring the project back
 category: Electronics / Controls
 summary: Built, wired and tuned a Betaflight FPV drone, using logged gyro data to tune PID gains and filters. GPS-logged top speed of 100+ mph.

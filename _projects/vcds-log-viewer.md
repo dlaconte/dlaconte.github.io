@@ -1,8 +1,8 @@
 ---
 title: VCDS log viewer
-order: 6
+order: 3
 category: Software / Python
-summary: A Python tool that loads a VCDS OBD log from my car, reports its duration and sample rate, and graphs any field over the whole log or a chosen time window.
+summary: A Python tool that graphs the sensor data recorded by VCDS, the diagnostic software I use on my car, so I can spot problems without scrolling through a spreadsheet.
 hero: /assets/img/projects/vcds-log-viewer/plot-whole.png
 hero_alt: Line graph of short-term fuel trim, bank 1, over a 22-second VCDS log, produced by the tool
 card_image: /assets/img/projects/vcds-log-viewer/plot-card.png
@@ -12,18 +12,18 @@ facts:
   - label: Language
     value: Python, with pandas and matplotlib
   - label: Input
-    value: VCDS OBD log files (CSV) from my 2006 Audi A3
+    value: Data logs (CSV files) recorded from my 2006 Audi A3
   - label: Status
     value: Working; module-log support planned
 ---
 
 ## Goal
 
-VCDS logs are long CSV files: at higher sample rates, a few minutes of driving is thousands of rows across many columns. Reviewing them by scrolling through numbers was overwhelming. I wanted a tool that turns a log into a graph I can read at a glance, then lets me zoom into a time range if something looks off.
+VCDS is diagnostic software for Audi and Volkswagen cars. I plug my laptop into the car, and it records live data from the sensors while I drive. Each recording is saved as a long CSV file, and at higher sample rates a few minutes of driving is thousands of rows across many columns. Reviewing them by scrolling through numbers was overwhelming. I wanted a tool that turns a log into a graph I can read at a glance, then lets me zoom into a time range if something looks off.
 
 ## How it works
 
-1. **Checks the file.** It only accepts VCDS OBD logs: the second line of a real log starts with `OBD`, so anything else is rejected with a message.
+1. **Checks the file.** It only accepts OBD logs, which hold the standard engine data that all modern cars report. The second line of a real log starts with `OBD`, so anything else is rejected with a message.
 2. **Loads and cleans it.** It reads the CSV with pandas and strips the extra headings and columns VCDS adds.
 3. **Reports the basics.** It prints the log duration, the sample rate and a numbered list of fields.
 4. **Graphs a field.** You pick a field by number, then choose the whole log or a section between two times.
@@ -58,7 +58,7 @@ Removing the extra headers and time columns leaves one time column plus the actu
 
 ## Using it
 
-A run on a fuel-trim log from my car:
+A run on a fuel trim log from my car. Fuel trim is how much the engine is correcting its fuel mixture, as a percentage:
 
 ```text
 please input VCDS OBD log or stop to end: fuel_trims.CSV

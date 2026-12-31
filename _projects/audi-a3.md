@@ -15,7 +15,7 @@ facts:
   - label: Learned from
     value: Audi service manuals, forums and YouTube
   - label: Tools
-    value: VCDS diagnostics and factory torque specs
+    value: VCDS (Audi and VW diagnostic software), factory torque specs
   - label: When
     value: 2025 – present
 ---
@@ -28,7 +28,7 @@ Understand how each system on the car works well enough to diagnose problems and
 
 **Symptom:** A short chirp and shudder, mostly in 2nd gear, when torque builds quickly around 1,900–2,300 rpm.
 
-**Diagnosis:** I logged the transmission with VCDS while holding 2nd gear up a hill, and added a marker to the log each time I felt a chirp. Every slip I caught was on K2, the clutch that drives the even gears. It slips for about 0.1 seconds, then grabs again.
+**Diagnosis:** I used VCDS, a diagnostic program for Audi and VW cars, to record the transmission's sensors while holding 2nd gear up a hill. I added a marker to the recording each time I felt a chirp. The car's DSG transmission has two clutches, and every slip I caught was on K2, the one that drives the even gears. It slips for about 0.1 seconds, then grabs again.
 
 I used the logs to rule out two other causes:
 
