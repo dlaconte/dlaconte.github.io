@@ -6,17 +6,12 @@ Personal portfolio site, served at [dominiclaconte.com](https://dominiclaconte.c
 
 | To change | Edit |
 | --- | --- |
-| Email, LinkedIn, resume link | `_config.yml` |
+| Email, LinkedIn | `_config.yml` |
 | About me text | `_includes/about.md` |
 | Intro line under your name | `index.html` (top) |
 | CAD/CAM gallery | `_data/cad_cam.yml` + images in `assets/img/cad-cam/` |
 | A project's write-up | `_projects/<name>.md` |
 | Colors, fonts, spacing | `assets/css/style.css` (variables at the top) |
-
-## Adding the resume
-
-1. Put the PDF at `assets/resume.pdf`.
-2. In `_config.yml`, set `resume: /assets/resume.pdf`.
 
 ## Adding a project
 

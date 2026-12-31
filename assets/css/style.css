@@ -80,13 +80,6 @@ code { font-size: 0.9em; }
 .site-nav { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; }
 .site-nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; }
 .site-nav a:hover { color: var(--accent); }
-.site-nav .nav-resume {
-  border: 1px solid var(--text);
-  border-radius: var(--radius);
-  padding: 4px 12px;
-  font-size: 0.95rem;
-}
-.site-nav a.nav-resume:hover { border-color: var(--accent); }
 @media (max-width: 600px) {
   .site-header { position: static; }
   .header-inner { padding-top: 10px; padding-bottom: 10px; row-gap: 6px; }
@@ -104,8 +97,6 @@ code { font-size: 0.9em; }
 .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
 
-.is-pending { color: var(--muted); cursor: default; }
-.site-nav .is-pending { border-style: dashed; border-color: var(--muted); }
 
 /* ---------- Intro ---------- */
 .intro { padding-top: 72px; padding-bottom: 24px; }
@@ -125,7 +116,6 @@ code { font-size: 0.9em; }
 a.button:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 .button-quiet { background: transparent; color: var(--text); border-color: var(--line); }
 a.button-quiet:hover { background: transparent; color: var(--accent); border-color: var(--accent); }
-.button.is-pending { background: transparent; color: var(--muted); border: 1px dashed var(--muted); }
 
 /* ---------- Sections ---------- */
 .section { padding-top: 72px; scroll-margin-top: 60px; }
