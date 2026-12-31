@@ -8,6 +8,10 @@ hero_alt: Finished carbon fiber skinned two-compartment tray with a glossy epoxy
 result: 1 ply · 4 coats
 result_note: Single-ply hand layup over a sealed PETG core.
 facts:
+  - label: Role
+    value: Personal project
+  - label: When
+    value: January 2026
   - label: Status
     value: Complete
   - label: Tools
