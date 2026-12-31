@@ -22,7 +22,7 @@ facts:
 
 ## Goal
 
-Understand how each system on the car works well enough to diagnose problems and fix them myself, and get the car ready for a supercharger build.
+Understand how each system on the car works well enough to diagnose problems and fix them myself, while preparing the car for a future supercharger build.
 
 ## DSG clutch diagnosis (in progress)
 
