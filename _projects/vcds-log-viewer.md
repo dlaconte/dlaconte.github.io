@@ -92,3 +92,17 @@ Because the tool only accepts OBD logs, it can't open module-specific logs, such
 ## Next
 
 Add support for module-specific logs, which use a different file format from OBD logs.
+
+## Full code
+
+The complete program, as submitted: 203 lines of Python. [View it on GitHub](https://github.com/dlaconte/dlaconte.github.io/blob/main/_includes/code/vcds_log_viewer.py).
+
+<details markdown="1">
+<summary>Show the code</summary>
+
+```python
+{% include code/vcds_log_viewer.py %}
+```
+
+</details>
+
