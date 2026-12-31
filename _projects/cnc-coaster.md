@@ -41,13 +41,13 @@ I used a part from the original program as a baseline. The pocket floors had a p
 
 ## CAM
 
-### Chamfer and engraving: 9:20 → 6:06
+### Reducing operation times
 
-In the original program, the top-face chamfer and engraving took 9:20 of machining time. The rebuilt operations cover the same features in 6:06, and the full program uses fewer tool changes.
+I went through the program looking for operations that could run faster and tool changes that could be removed, which brought the full cycle from 42 to 37 minutes. The top-face chamfer and engraving are one example: the same features went from 9:20 to 6:06, about 35% less machining time.
 
 <div class="gallery gallery-cad gallery-wide">
-{% include figure.html src="/assets/img/projects/cnc-coaster/cam-time-old.png" caption="Original program: chamfer and engraving, 9:20." alt="Fusion CAM showing the original program's three chamfer and engraving operations with a total machining time of 9 minutes 20 seconds" %}
-{% include figure.html src="/assets/img/projects/cnc-coaster/cam-time-new.png" caption="Rebuilt program: chamfer, CODES and year engraving, 6:06." alt="Fusion CAM showing the rebuilt program's chamfer and engraving operations with a total machining time of 6 minutes 6 seconds" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/cam-time-old.png" caption="Example, before: chamfer and engraving operations in the original program, 9:20." alt="Fusion CAM showing the original program's three chamfer and engraving operations with a total machining time of 9 minutes 20 seconds" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/cam-time-new.png" caption="Example, after: the same operations in my rebuilt program, 6:06." alt="Fusion CAM showing the rebuilt program's chamfer and engraving operations with a total machining time of 6 minutes 6 seconds" %}
 </div>
 
 ### Floor finish
