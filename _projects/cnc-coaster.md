@@ -76,11 +76,11 @@ The toolpaths behind the new finish:
 
 ## Machining
 
-Stock is first cut into 5 × 5 squares on the bandsaw. That step stayed; the bandsaw step I removed came later, between milling operations.
+I start by cutting the stock into 5 × 5 inch squares on the bandsaw. Next I mill notches into the ends of each blank, which gives me a repeatable way to locate the part when I flip it for the second side.
 
 <div class="gallery gallery-tall gallery-3">
-{% include figure.html src="/assets/img/projects/cnc-coaster/stock-cut.jpg" caption="Cutting stock into 5 × 5 squares on the bandsaw." alt="Aluminum plate being cut into square blanks on a bandsaw" %}
-{% include figure.html src="/assets/img/projects/cnc-coaster/end-notches.jpg" caption="Machining the end reference notches." alt="End mill with coolant machining notches into the end of the aluminum stock" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/stock-cut.jpg" caption="Cutting the stock into 5 × 5 inch squares." alt="Aluminum plate being cut into square blanks on a bandsaw" %}
+{% include figure.html src="/assets/img/projects/cnc-coaster/end-notches.jpg" caption="Prepping the stock: milling the end notches." alt="End mill with coolant machining notches into the end of the aluminum stock" %}
 {% include figure.html src="/assets/img/projects/cnc-coaster/side-1-in-vise.jpg" caption="Side 1 machined into the plate stock, held in the vise." alt="Side 1 machined into aluminum plate stock, held in the mill vise" %}
 </div>
 
@@ -106,7 +106,7 @@ Time per part was cut in half, from 5.5 to 2.75 hours, with better surface finis
 
 ## Soft jaws
 
-To further improve production, I designed a set of soft jaws for the vise and milled them myself.
+Milling the end notches works, but it adds a prep step to every part. I designed and milled a set of soft jaws to hold and locate the part in the vise instead, so I can move away from the notches.
 
 <div class="gallery gallery-cad gallery-2">
 {% include figure.html src="/assets/img/projects/cnc-coaster/soft-jaws.png" caption="Soft jaw design." alt="CAD model of a soft jaw with a locating ledge and two mounting holes" %}
