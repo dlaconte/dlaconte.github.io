@@ -77,7 +77,7 @@ An aluminum mold frame holds a pair of interchangeable insert halves, so each ne
 
 Early inserts were FDM printed in PETG, which made each change to the part cheap and fast to test. Early shots had flash and incomplete fills, and the bracket grew from a short version to the full L-bracket with a mounting tab.
 
-Every CAD change was checked against the process. Thin fins short-shot at 120 psi, so I thickened the radar-side bracket's fins from 0.65 to 1.5 mm. Holes went where a screw core could form them, and the cover kept even walls of about 1 mm so it filled evenly.
+Every CAD change was checked against the process. Thin fins short-shot at 120 psi, so I thickened the radar-side bracket's fins from 0.65 to 1.5 mm. Holes went where a screw core could form them, and the cap kept even walls of about 1 mm so it filled evenly.
 
 <div class="gallery gallery-tall">
 {% include figure.html src="/assets/img/projects/radar-connector/early-shot-flash.jpg" caption="An early shot on a PETG insert, with heavy flash." alt="Orange polypropylene shot over a purple printed insert, with large flash around the part" %}
@@ -102,22 +102,22 @@ Once the geometry was roughly settled, I switched to SLA resin inserts printed o
 
 ## Final part
 
-The finished system: a bracket on the detector and one on the mount, each holding half of the magnetic pogo pin, with a molded cover on the cable end.
+The finished system: a bracket on the detector and one on the mount, each holding half of the magnetic pogo pin, with a molded cap on the cable end.
 
 <div class="gallery gallery-tall">
 {% include figure.html src="/assets/img/projects/radar-connector/final-detector.jpg" caption="Detector-side bracket, with the pogo pins exposed." alt="Radar detector with the molded bracket and pogo pin installed on its end" %}
 {% include figure.html src="/assets/img/projects/radar-connector/final-on-mount.jpg" caption="Detector seated on its mount." alt="Radar detector on its suction mount with the connector brackets joined and the cable routed away" %}
-{% include figure.html src="/assets/img/projects/radar-connector/final-mount-cable.jpg" caption="Mount-side bracket with the cable and cover." alt="Mount-side L-bracket wired with braided cable and the molded cover" %}
+{% include figure.html src="/assets/img/projects/radar-connector/final-mount-cable.jpg" caption="Mount-side bracket with the cable and cap." alt="Mount-side L-bracket wired with braided cable and the molded cap" %}
 {% include figure.html src="/assets/img/projects/radar-connector/final-installed.jpg" caption="Both halves installed." alt="Detector-side and mount-side brackets installed, shown separated" %}
 </div>
 
 ## Production run
 
-75 parts in total: 25 each of the mount bracket, radar bracket and cover, plus about 15 extra from a non-final mold.
+75 parts in total: 25 each of the mount bracket, radar bracket and cap, plus about 15 extra from a non-final mold.
 
 <div class="gallery">
 {% include figure.html src="/assets/img/projects/radar-connector/production-batch.jpg" caption="Part of the production run." alt="Many molded black brackets laid out on a workbench" %}
-{% include figure.html src="/assets/img/projects/radar-connector/production-run.jpg" caption="The full run laid out by part type." alt="The full production run of brackets and covers laid out in rows by part type" %}
+{% include figure.html src="/assets/img/projects/radar-connector/production-run.jpg" caption="The full run laid out by part type." alt="The full production run of brackets and caps laid out in rows by part type" %}
 </div>
 
 ## Tolerances
@@ -128,8 +128,8 @@ The press fit only works if the slot for the pogo pin comes out the same size ev
 | --- | --- | --- | --- | --- |
 | Mount bracket | 12.50 | 12.317 | 0.038 | 0.0015 |
 | Radar bracket | 12.50 | 12.295 | 0.052 | 0.0020 |
-| Cover | 14.50 | 14.689 | 0.077 | 0.0030 |
+| Cap | 14.50 | 14.689 | 0.077 | 0.0030 |
 
-Both bracket slots came out about 0.2 mm smaller than the pogo pin body, which gives the press fit, and their averages are only 0.02 mm apart. The cover came out about 0.2 mm larger than the pogo pin, so it can fit over it.
+Both bracket slots came out about 0.2 mm smaller than the pogo pin body, which gives the press fit, and their averages are only 0.02 mm apart. The cap came out about 0.2 mm larger than the pogo pin, so it can fit over it.
 
-The brackets were the most consistent because they shrink around a fixed core that forms the slot. The cover varied about twice as much as the mount bracket (p ≈ 0.001), which matches how hard it was to get it to fit. My takeaway was that constrained features hold tolerance.
+The brackets were the most consistent because they shrink around a fixed core that forms the slot. The cap varied about twice as much as the mount bracket (p ≈ 0.001), which matches how hard it was to get it to fit. My takeaway was that constrained features hold tolerance.
