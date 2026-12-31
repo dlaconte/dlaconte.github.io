@@ -77,7 +77,7 @@ An aluminum mold frame holds a pair of interchangeable insert halves, so each ne
 
 Early inserts were FDM printed in PETG, which made each change to the part cheap and fast to test. Early shots had flash and incomplete fills, and the bracket grew from a short version to the full L-bracket with a mounting tab.
 
-Every CAD change was checked against the process. Thin fins short-shot at 120 psi, so I thickened the radar-side bracket's fins from 0.65 to 1.5 mm. Holes went where a screw core could form them, and the cap kept even walls of about 1 mm so it filled evenly.
+Due to shrinkage during cooling, I had to increase the thickness of the radar-side bracket's fins from 0.65 to 1.5 mm. I placed the holes where a screw core could form them, and kept the cap's walls at about 1 mm all around so it would fill evenly.
 
 <div class="gallery gallery-tall">
 {% include figure.html src="/assets/img/projects/radar-connector/early-shot-flash.jpg" caption="An early shot on a PETG insert, with heavy flash." alt="Orange polypropylene shot over a purple printed insert, with large flash around the part" %}
