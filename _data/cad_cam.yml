@@ -27,12 +27,12 @@
 - image: /assets/img/projects/radar-connector/cad-mold-core.png
   title: Bracket mold, core half
   software: Fusion
-  caption: The raised boss forms the connector pocket in the molded part.
+  caption: The raised boss forms the pogo pin slot in the molded part.
   project: radar-connector
 - image: /assets/img/projects/radar-connector/cad-l-bracket.png
   title: Connector L-bracket
   software: Fusion
-  caption: Final molded bracket with the mounting tab, screw hole and connector slot.
+  caption: Final molded bracket with the mounting tab, screw hole and pogo pin slot.
   project: radar-connector
 - image: /assets/img/projects/radar-connector/cad-clip.png
   title: Cable-management cap

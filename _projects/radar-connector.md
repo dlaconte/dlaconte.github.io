@@ -4,10 +4,10 @@ order: 2
 category: Injection molding
 summary: Designed and injection molded a polypropylene bracket that gives my radar detector a magnetic power connection to its mount, iterating on 3D-printed mold inserts.
 hero: /assets/img/projects/radar-connector/final-pair.jpg
-hero_alt: The two finished molded brackets, wired with braided cable, with the magnetic pogo-pin connectors facing up
+hero_alt: The two finished molded brackets, wired with braided cable, with the magnetic pogo pins facing up
 card_image: /assets/img/projects/radar-connector/final-pair.jpg
 result: 0.038 mm
-result_note: Standard deviation of the connector slot across 25 molded mount brackets, about 0.0015 in. 75 parts molded in total.
+result_note: Standard deviation of the pogo pin slot across 25 molded mount brackets, about 0.0015 in. 75 parts molded in total.
 facts:
   - label: Role
     value: Solo project for a class (design, molds, molding)
@@ -23,7 +23,7 @@ facts:
 
 ## Goal
 
-Give my radar detector a magnetic power connection to its mount. Molded brackets hold a magnetic pogo-pin connector between the detector and the mount, so power connects when the detector is set in place. A molded cap fits over the ends of the parts for cable management.
+Give my radar detector a magnetic power connection to its mount. Molded brackets hold a magnetic pogo pin between the detector and the mount, so power connects when the detector is set in place. A molded cap fits over the ends of the parts for cable management.
 
 ## Fitting an existing system
 
@@ -33,7 +33,7 @@ I worked in this order:
 
 1. Measured the detector and mount and modeled them as rough bodies.
 2. Drew the bracket profiles around them, so the mounting points were part of the design from the start.
-3. Modeled the pogo-pin connector. It is press-fit into the brackets, which made it the most critical tolerance.
+3. Modeled the pogo pin. It is press-fit into the brackets, which made it the most critical tolerance.
 4. 3D printed the brackets and checked them on the real detector and mount before molding.
 
 <div class="gallery gallery-3">
@@ -44,15 +44,15 @@ I worked in this order:
 
 ## Design
 
-I modeled the brackets, the cap and the connector in Fusion. The connector is 14.50 × 4.00 mm overall with a 12.50 mm body, and everything else is sized around it.
+I modeled the brackets, the cap and the pogo pin in Fusion. The pogo pin is 14.50 × 4.00 mm overall with a 12.50 mm body, and everything else is sized around it.
 
 <div class="gallery gallery-cad gallery-3">
-{% include figure.html src="/assets/img/projects/radar-connector/cad-l-bracket.png" caption="Final L-bracket, with the mounting tab, screw hole and connector slot." alt="CAD model of the L-shaped bracket with a square mounting tab and an oval connector slot" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-l-bracket.png" caption="Final L-bracket, with the mounting tab, screw hole and pogo pin slot." alt="CAD model of the L-shaped bracket with a square mounting tab and an oval pogo pin slot" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-l-bracket-side.png" caption="L-bracket, side view." alt="Side view of the L-bracket CAD model" %}
-{% include figure.html src="/assets/img/projects/radar-connector/cad-bracket.png" caption="Short bracket version, with the connector slot." alt="CAD model of the bracket with an oval connector slot and a mounting hole in one tab" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-bracket.png" caption="Short bracket version, with the pogo pin slot." alt="CAD model of the bracket with an oval pogo pin slot and a mounting hole in one tab" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-clip.png" caption="Cable-management cap that fits over the ends of the parts." alt="CAD model of the small cable-management cap with a raised oval collar" %}
-{% include figure.html src="/assets/img/projects/radar-connector/cad-connector.png" caption="Model of the magnetic pogo-pin connector, used to size its pocket." alt="CAD model of the pogo-pin connector with two magnet faces and two pin holes" %}
-{% include figure.html src="/assets/img/projects/radar-connector/cad-connector-sketch.png" caption="Connector dimensions: 12.50 mm body, 14.50 mm overall, Ø3.00 magnets and Ø1.50 pins." alt="Dimensioned sketch of the pogo-pin connector" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-connector.png" caption="Model of the magnetic pogo pin, used to size its slot." alt="CAD model of the pogo pin, with two magnet faces and two contact pins" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-connector-sketch.png" caption="Pogo pin dimensions: 12.50 mm body, 14.50 mm overall, Ø3.00 magnets and Ø1.50 pins." alt="Dimensioned sketch of the pogo pin" %}
 </div>
 
 ## Mold setup
@@ -68,7 +68,7 @@ An aluminum mold frame holds a pair of interchangeable insert halves, so each ne
 
 <div class="gallery gallery-cad">
 {% include figure.html src="/assets/img/projects/radar-connector/cad-mold-cavity.png" caption="Bracket mold, cavity half with the sprue." alt="CAD model of a mold insert half with the bracket cavity and a tapered sprue" %}
-{% include figure.html src="/assets/img/projects/radar-connector/cad-mold-core.png" caption="Bracket mold, core half with the boss that forms the connector pocket." alt="CAD model of the opposite mold insert half with a raised oval boss" %}
+{% include figure.html src="/assets/img/projects/radar-connector/cad-mold-core.png" caption="Bracket mold, core half with the boss that forms the pogo pin slot." alt="CAD model of the opposite mold insert half with a raised oval boss" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-clip-mold-cavity.png" caption="Cap mold, cavity half with the gate and sprue." alt="CAD model of the cap mold insert half with a small cavity and tapered sprue" %}
 {% include figure.html src="/assets/img/projects/radar-connector/cad-clip-mold-core.png" caption="Cap mold, core half with the pin that forms the collar's opening." alt="CAD model of the cap mold insert half with a core pin" %}
 </div>
@@ -102,10 +102,10 @@ Once the geometry was roughly settled, I switched to SLA resin inserts printed o
 
 ## Final part
 
-The finished system: a bracket on the detector and one on the mount, each holding half of the magnetic pogo-pin connector, with a molded cover on the cable end.
+The finished system: a bracket on the detector and one on the mount, each holding half of the magnetic pogo pin, with a molded cover on the cable end.
 
 <div class="gallery gallery-tall">
-{% include figure.html src="/assets/img/projects/radar-connector/final-detector.jpg" caption="Detector-side bracket, with the pogo pins exposed." alt="Radar detector with the molded bracket and pogo-pin connector installed on its end" %}
+{% include figure.html src="/assets/img/projects/radar-connector/final-detector.jpg" caption="Detector-side bracket, with the pogo pins exposed." alt="Radar detector with the molded bracket and pogo pin installed on its end" %}
 {% include figure.html src="/assets/img/projects/radar-connector/final-on-mount.jpg" caption="Detector seated on its mount." alt="Radar detector on its suction mount with the connector brackets joined and the cable routed away" %}
 {% include figure.html src="/assets/img/projects/radar-connector/final-mount-cable.jpg" caption="Mount-side bracket with the cable and cover." alt="Mount-side L-bracket wired with braided cable and the molded cover" %}
 {% include figure.html src="/assets/img/projects/radar-connector/final-installed.jpg" caption="Both halves installed." alt="Detector-side and mount-side brackets installed, shown separated" %}
@@ -122,14 +122,14 @@ The finished system: a bracket on the detector and one on the mount, each holdin
 
 ## Tolerances
 
-The press fit only works if the slot for the pogo-pin connector comes out the same size every time, so I measured that feature on 25 parts of each type.
+The press fit only works if the slot for the pogo pin comes out the same size every time, so I measured that feature on 25 parts of each type.
 
-| Part | Connector size (mm) | Measured mean (mm) | Std. dev. (mm) | Std. dev. (in) |
+| Part | Pogo pin size (mm) | Measured mean (mm) | Std. dev. (mm) | Std. dev. (in) |
 | --- | --- | --- | --- | --- |
 | Mount bracket | 12.50 | 12.317 | 0.038 | 0.0015 |
 | Radar bracket | 12.50 | 12.295 | 0.052 | 0.0020 |
 | Cover | 14.50 | 14.689 | 0.077 | 0.0030 |
 
-Both bracket slots came out about 0.2 mm smaller than the connector body, which gives the press fit, and their averages are only 0.02 mm apart. The cover came out about 0.2 mm larger than the connector, so it can fit over it.
+Both bracket slots came out about 0.2 mm smaller than the pogo pin body, which gives the press fit, and their averages are only 0.02 mm apart. The cover came out about 0.2 mm larger than the pogo pin, so it can fit over it.
 
 The brackets were the most consistent because they shrink around a fixed core that forms the slot. The cover varied about twice as much as the mount bracket (p ≈ 0.001), which matches how hard it was to get it to fit. My takeaway was that constrained features hold tolerance.
