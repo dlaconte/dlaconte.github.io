@@ -23,7 +23,7 @@ facts:
 
 ## Goal
 
-Give my radar detector a magnetic power connection to its mount. Molded brackets hold a magnetic pogo pin between the detector and the mount, so power connects when the detector is set in place. A molded cap fits over the ends of the parts for cable management.
+Give my radar detector a magnetic power connection to its mount. Molded brackets hold a magnetic pogo pin between the detector and the mount, so power connects when the detector is set in place. A molded cap press-fits onto the ends of the parts for cable management.
 
 ## Fitting an existing system
 
@@ -122,7 +122,7 @@ The finished system: a bracket on the detector and one on the mount, each holdin
 
 ## Tolerances
 
-The press fit only works if the slot for the pogo pin comes out the same size every time, so I measured that feature on 25 parts of each type.
+The pogo pin and the cap are both press fits, so they only work if the parts come out the same size every time. I measured the press-fit dimension on 25 parts of each type.
 
 | Part | Pogo pin size (mm) | Measured mean (mm) | Std. dev. (mm) | Std. dev. (in) |
 | --- | --- | --- | --- | --- |
@@ -130,6 +130,6 @@ The press fit only works if the slot for the pogo pin comes out the same size ev
 | Radar bracket | 12.50 | 12.295 | 0.052 | 0.0020 |
 | Cap | 14.50 | 14.689 | 0.077 | 0.0030 |
 
-Both bracket slots came out about 0.2 mm smaller than the pogo pin body, which gives the press fit, and their averages are only 0.02 mm apart. The cap came out about 0.2 mm larger than the pogo pin, so it can fit over it.
+Both bracket slots came out about 0.2 mm smaller than the pogo pin body, which gives the press fit, and their averages are only 0.02 mm apart. The cap is also press-fit, and averaged about 0.2 mm over the 14.50 mm dimension.
 
 The brackets were the most consistent because they shrink around a fixed core that forms the slot. The cap varied about twice as much as the mount bracket (p ≈ 0.001), which matches how hard it was to get it to fit. My takeaway was that constrained features hold tolerance.
