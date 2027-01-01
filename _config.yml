@@ -7,7 +7,7 @@ email: dlaconte@wesleyan.edu
 linkedin: https://www.linkedin.com/in/dominic-laconte
 
 # About section: write the text in _includes/about.md, then change this to true.
-show_about: false
+show_about: true
 
 markdown: kramdown
 
